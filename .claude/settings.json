@@ -1,0 +1,12 @@
+{
+  "skillOverrides": {
+    "samsung-tizen-app": "on",
+    "humanizer": "on",
+    "humanizer-da": "on",
+    "project-skill-trim": "off"
+  },
+  "enabledPlugins": {
+    "superpowers@anthropic-plugin-directory": true,
+    "frontend-design@claude-plugins-official": true
+  }
+}

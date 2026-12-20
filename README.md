@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/cocodedk/copenhagen-weather-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/cocodedk/copenhagen-weather-tv/actions/workflows/ci.yml)
 [![Pages](https://github.com/cocodedk/copenhagen-weather-tv/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/cocodedk/copenhagen-weather-tv/actions/workflows/deploy-pages.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A packaged web app (`.wgt`) for Samsung Smart TVs: current conditions, 24-hour
 outlook and a 7-day forecast for Copenhagen, driven entirely by the remote.
